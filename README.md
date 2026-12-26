@@ -4,7 +4,7 @@ A one-month-ahead forecast of euro area HICP annual inflation, made with data up
 
 **Forecast for October 2026: 4.1%**, with a 50% interval of 3.9% to 4.3% and a 90% interval of 3.5% to 4.7%.
 
-**Eurostat flash estimate (November 4, 2026): 4.0%**, inside both intervals. The final figure comes out on November 18, 2026 (see [Evaluation](#evaluation)).
+**Actual figure (Eurostat final release, November 18, 2026): 4.0%**, inside both intervals. The forecast missed by 0.1 percentage points (see [Evaluation](#evaluation)).
 
 ![Forecast with 50% and 90% intervals](output/forecast_fan.png)
 
@@ -72,21 +72,31 @@ The model is univariate, so it does not see energy prices, which drive much of t
 
 ## Evaluation
 
-*Preliminary, based on the flash estimate. I will update it with the final figure on November 18, 2026.*
-
-Eurostat's flash estimate puts euro area annual inflation in October 2026 at 4.0%, up from 3.8% in September. My forecast was 4.10%, so the error (actual minus forecast) is -0.1 percentage points.
+Eurostat's final release (November 18, 2026) confirmed the flash estimate: euro area annual inflation rose from 3.8% in September to 4.0% in October 2026. My forecast was 4.10%, so the error (actual minus forecast) is -0.1 percentage points.
 
 | | October 2026 |
 |---|---|
+| Final figure (Eurostat, November 18) | 4.0% |
 | Flash estimate (Eurostat, November 4) | 4.0% |
-| My forecast | 4.10% |
-| My 50% interval | 3.86% to 4.34% |
-| My 90% interval | 3.52% to 4.68% |
-| Market consensus | 4.0% |
+| My forecast (November 3) | 4.10% |
+| My 50% interval | 3.86% to 4.34% (inside) |
+| My 90% interval | 3.52% to 4.68% (inside) |
 
-The flash value falls inside my 50% interval. The error is about 0.3 times the standard deviation of the model's one-month errors since 2015 (0.354), so it is smaller than a typical error of the model. The model got the direction right: prices rose more this October than in October 2025, so the annual rate went up from 3.8%. The market consensus was exactly right and my forecast was one decimal too high.
+The actual value falls inside both intervals. The error is about 0.3 times the standard deviation of the model's one-month errors since 2015 (0.354), so it is smaller than a typical error of the model. The model got the direction right: prices rose more this October than in October 2025, so the annual rate went up.
 
-By component, energy prices were 20.8% higher than a year earlier (18.9% in September), services inflation was 3.3% (3.2%), food, alcohol and tobacco 1.6% and non-energy industrial goods 1.2%. My model is univariate, so I cannot compare it with these components directly. One possible reason for the small overshoot is lag 6, which carried about half of the predicted monthly increase from April 2026, a month pushed up by energy prices and Easter. With a single observation this is only a guess.
+**Why it was slightly too high.** Energy prices were 21.0% higher than a year earlier and contributed 1.89 points of the 4.0%. The largest part of my forecast came from the April 2026 price jump (1.02%) through the lag-6 coefficient (0.269). Holding the model fixed, a typical April would have given an October forecast of 3.93% to 3.97%. So the small overshoot is consistent with lag 6 carrying part of an energy-driven April into October, although one observation cannot prove it.
+
+**Compared with other forecasts for October:**
+
+| Forecast | October 2026 | Error (actual minus forecast) |
+|---|---|---|
+| Market consensus | 4.0% | 0.0 |
+| Pantheon Macroeconomics | 4.0% | 0.0 |
+| **My forecast** | **4.1%** | **-0.1** |
+| Trading Economics model | 3.9% | +0.1 |
+| BofA Global Research | 3.7% | +0.3 |
+
+**One month further.** My two-month-ahead forecast for November (4.34%) was too high: inflation fell to 3.7% as energy prices fell. That is outside my 50% interval but inside my 90% interval (3.41% to 5.26%).
 
 ## Author
 
